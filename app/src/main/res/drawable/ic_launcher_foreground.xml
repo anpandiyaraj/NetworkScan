@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer radar ring -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,26 A28,28 0 1,1 53.99,26 Z"
+        android:strokeWidth="2.8"
+        android:strokeColor="#64B5F6" />
+    <!-- Middle radar ring -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,36 A18,18 0 1,1 53.99,36 Z"
+        android:strokeWidth="2.8"
+        android:strokeColor="#BBDEFB" />
+    <!-- Radar sweep beam -->
+    <path
+        android:fillColor="#4490CAF9"
+        android:pathData="M54,54 L73.8,34.2 A28,28 0 0,1 82,54 Z" />
+    <!-- Sweep line -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,54 L73.8,34.2"
+        android:strokeWidth="2.8"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round" />
+    <!-- Center hub node -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,48.5 A5.5,5.5 0 1,1 53.99,48.5 Z" />
+    <!-- Discovered device nodes -->
+    <path
+        android:fillColor="#69F0AE"
+        android:pathData="M73.8,31.2 A3.5,3.5 0 1,1 73.79,31.2 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M35,51 A3,3 0 1,1 34.99,51 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,79 A3,3 0 1,1 53.99,79 Z" />
+</vector>
